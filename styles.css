@@ -1181,7 +1181,8 @@ h3 {
 .step-image {
   display: block;
 
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
 
   border-radius: 9px;
